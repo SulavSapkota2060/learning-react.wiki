@@ -2,7 +2,7 @@
 
 ![React Logo](https://reactjs.org/logo-og.png)
 
-Welcome to the **Official Wiki** of my Learning-React Repository. This is the repository where I learned how to use React and it core functions.
+Welcome to the **Official Wiki** of my Learning-React Repository. This is the repository where I learned how to use React and its core functions.
 
 
 The things I have covered in this repository are mentioned below: 
