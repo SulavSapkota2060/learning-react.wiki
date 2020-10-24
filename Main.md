@@ -15,3 +15,5 @@ The things I have covered in this repository are mentioned below:
 * Context API
 * React Hooks
 * Lifecycle Hooks
+
+Learn more about react here: [React Documentation](https://reactjs.org/docs/getting-started.html)
